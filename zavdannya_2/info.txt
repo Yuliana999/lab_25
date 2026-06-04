@@ -1,0 +1,3 @@
+tse miy tekstoviy fayl dlya laboratornoi roboti 25
+nodejs - ce platforma dlya vikonannya javascript poza brauzerom
+modul fs dozvolyaye pracyuvati z faylamy
